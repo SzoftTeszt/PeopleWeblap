@@ -45,6 +45,12 @@ img{
     width: 50%;
 }
 
+.navbar{
+    position:sticky;
+    top:0;
+
+}
+
 .navbar ul li{
     width:20%;
     float:left;
